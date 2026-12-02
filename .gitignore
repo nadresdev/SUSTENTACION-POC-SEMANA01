@@ -1,0 +1,21 @@
+# Maven
+target/
+
+# Eclipse / Spring Tool Suite
+.classpath
+.project
+.settings/
+.metadata/
+bin/
+
+# IntelliJ / VS Code
+.idea/
+*.iml
+.vscode/
+
+# SO
+.DS_Store
+Thumbs.db
+
+# Material de presentación (no versionar)
+GUION_VIDEO.md
